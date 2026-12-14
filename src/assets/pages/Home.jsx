@@ -1,6 +1,11 @@
 import Navbar from "../components/Navbar";
 import BgImage from "../images/bgImage.jpg"
+import { Link } from "react-router-dom";
 export default function Home(){
+
+    function findVans(){
+        {}
+    }
     return (
         <>
             <Navbar />
@@ -18,7 +23,9 @@ export default function Home(){
                         Add adventure to your life by joining the #vanlife movement. Rent the perfect van to make your perfect road trip.
                     </h2>
                     <div className="rounded-2xl bg-orange-500 md:px-12 md:py-4 px-24 py-8">
-                        <button>Find your van</button>
+                        <button>
+                            <Link to="/Vans">Find your van</Link>
+                        </button>
                     </div>
                 </div>
             </div>

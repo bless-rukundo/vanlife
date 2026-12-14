@@ -8,6 +8,7 @@ export default function Navbar() {
         <Link to="/">#VANLIFE</Link>
     </nav>
     <nav className="flex gap-4">
+      <Link to="/Vans">Van </Link>
       <Link to="/">Home</Link>
       <Link to="/about">About</Link>
     </nav>
