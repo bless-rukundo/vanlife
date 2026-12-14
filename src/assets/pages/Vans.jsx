@@ -2,6 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import Footer from "../components/footer";
 import Navbar from "../components/Navbar";
+import VanDetail from "./Vandetail";
 import { useState, useEffect } from "react";
 
 export default function Van() {
@@ -14,7 +15,9 @@ export default function Van() {
     }, []);
 
     const vanElements = vans.map(van => (
-        <div key={van.id} className="">
+        
+        <div key={van.id} className="van-tile">
+            <Link to={`/vans/${van.id}`}>
             <img src={van.imageUrl} alt={van.name} className="rounded-lg" />
             <div className="flex justify-between">
                 <h3 className="text-2xl text-border">{van.name}</h3>
@@ -24,6 +27,7 @@ export default function Van() {
                 <p className="small">/day</p>
             </div>
             <b className={`van-type ${van.type} selected`}><button className="rounded-xl bg-orange-400 px-6 py-4">{van.type}</button></b>
+            </Link>
         </div>
     ));
 
@@ -39,9 +43,10 @@ export default function Van() {
                 <Link to="/Vans" className="flex px-8 py-4">clear filters</Link>
                 </div>
             </div>
-            <div className="grid grid-cols-2 gap-8 max-w-6xl mx-auto px-4 mt-4">
+            <div className="van-tile grid grid-cols-2 gap-8 max-w-6xl mx-auto px-4 mt-4">
                 {vanElements}
             </div>
+
             <Footer /> 
         </>
     );
