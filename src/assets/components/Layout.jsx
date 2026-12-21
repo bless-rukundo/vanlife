@@ -1,10 +1,11 @@
 import React from "react";
 import { Outlet } from "react-router-dom";
+import Navbar from "./Navbar";
 
 export default function Layout(){
     return (
         <>
-        <h1>Layout stuffs</h1>
+        <Navbar />
         <Outlet />
         </>
     )

@@ -1,8 +1,8 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import Footer from "../components/footer";
-import Navbar from "../components/Navbar";
-import VanDetail from "./Vandetail";
+
+import VanDetail from "./VanDetail";
 import { useState, useEffect } from "react";
 
 export default function Van() {
@@ -33,7 +33,6 @@ export default function Van() {
 
     return (
         <>
-            <Navbar />
             <div className="max-w-6xl mx-auto px-6 gap-4">
                 <h1 className="text-2xl text-bold">Expore Our Van options</h1>
                 <div className="flex gap-4 gap-14">

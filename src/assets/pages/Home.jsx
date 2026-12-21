@@ -1,4 +1,4 @@
-import Navbar from "../components/Navbar";
+
 import BgImage from "../images/bgImage.jpg"
 import { Link } from "react-router-dom";
 export default function Home(){
@@ -8,7 +8,7 @@ export default function Home(){
     }
     return (
         <>
-            <Navbar />
+            
             <div className="relative w-full">
                 <img
                     src={BgImage}

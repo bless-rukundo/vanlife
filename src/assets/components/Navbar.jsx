@@ -10,6 +10,7 @@ export default function Navbar() {
     <nav className="flex gap-4">
       <Link to="/Vans">Van </Link>
       <Link to="/">Home</Link>
+      <Link to="/host">Host</Link>
       <Link to="/about">About</Link>
     </nav>
     </div>
