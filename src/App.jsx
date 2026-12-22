@@ -11,6 +11,10 @@ import Dashboard from './assets/pages/host/Dashboard'
 import Income from './assets/pages/host/Income'
 import Review from './assets/pages/host/Review'
 import HostVans from './assets/pages/host/HostVans'
+import HostVanDetail from './assets/pages/host/HostVanDetails'
+import HostVanInfo from './assets/pages/host/HostVanInfo'
+import HostVanPricing from './assets/pages/host/HostVanPricing'
+import HostVanPhotos from './assets/pages/host/HostVanPhotos'
 export default function App() {
   return (
     <>
@@ -29,7 +33,12 @@ export default function App() {
             <Route path="host" element={<HostLayout />}>
             <Route index element={<Dashboard />}></Route>
             <Route path="income" element={<Income />}></Route>
-            <Route path="van" element={<HostVans />}></Route>
+            <Route path="vans" element={<HostVans />}></Route>
+            <Route path="vans/:id" element={<HostVanDetail />}>
+              <Route index element={<HostVanInfo />}></Route>
+              <Route path="pricing" element={<HostVanPricing />}></Route>
+              <Route path="photos" element={<HostVanPhotos />}></Route>
+            </Route>
             <Route path="review" element={<Review />}></Route>
             </Route>
          </Route>
