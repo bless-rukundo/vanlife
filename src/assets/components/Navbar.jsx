@@ -1,17 +1,19 @@
-import { Link } from "react-router-dom";
+import { NavLink } from "react-router-dom";
+
+const classLink = ({isActive})=> isActive ? "font-bold text-underline" : "hover:underline"
 
 export default function Navbar() {
   return (
     <>
     <div className="flex gap-4 p-4 justify-between">
     <nav>
-        <Link to="/">#VANLIFE</Link>
+        <NavLink to="/" className={classLink}>#VANLIFE</NavLink>
     </nav>
     <nav className="flex gap-4">
-      <Link to="/Vans">Van </Link>
-      <Link to="/">Home</Link>
-      <Link to="/host">Host</Link>
-      <Link to="/about">About</Link>
+      <NavLink className={classLink} to="/Vans">Van </NavLink>
+      <NavLink className={classLink} end to="/">Home</NavLink>
+      <NavLink className={classLink} to="/host">Host</NavLink>
+      <NavLink className={classLink} to="/about">About</NavLink>
     </nav>
     </div>
     </>
