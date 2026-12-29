@@ -12,7 +12,7 @@ export default function HostVanDetail() {
     }, [id]);
 
     if (!van) {
-        return <h2 className="p-6 text-xl">Loading...</h2>;
+        return (<h2 className="p-6 text-xl">Loading...</h2>);
     }
 
     const linkClass = ({ isActive }) =>
@@ -26,12 +26,12 @@ export default function HostVanDetail() {
 
             <div className="bg-white rounded p-6 mt-6">
                 <div className="flex items-center gap-5">
-                    <img src={van.imageUrl} alt={van.name} className="w-40 rounded" />
-                    <div>
+                    <img src={van.imageUrl} alt={van.name} className="w-60 rounded" />
+                    <div className="mb-0">
                         <span className="inline-block rounded bg-orange-600 px-4 py-1 text-white capitalize">
                             {van.type}
                         </span>
-                        <h1 className="text-2xl font-bold mt-3">{van.name}</h1>
+                        <h1 className="text-2xl font-bold mt-6">{van.name}</h1>
                         <p><b className="text-xl">${van.price}</b>/day</p>
                     </div>
                 </div>
@@ -41,8 +41,6 @@ export default function HostVanDetail() {
                     <NavLink to="pricing" className={linkClass}>Pricing</NavLink>
                     <NavLink to="photos" className={linkClass}>Photos</NavLink>
                 </nav>
-
-                {/* The tab pages read this van with useOutletContext() */}
                 <Outlet context={{ van }} />
             </div>
         </section>
